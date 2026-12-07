@@ -1,3 +1,9 @@
+![LifeQuest](repo-cover.svg)
+
+**Inside Chronocraft, the LifeQuest RPG.** Follow a daily task from the [quest board](src/components/QuestBoard.tsx) to the [reward calculation](server/rpgEngine.ts), or explore the [boss arena](src/components/BossArena.tsx).
+
+---
+
 # Chronocraft: Life RPG
 
 An immersive Life RPG converting daily productivity, habits, and tasks into an engaging virtual progression system with non-linear leveling, character stats, boss battles, shop economy, and real SQLite relational database persistence.
